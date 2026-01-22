@@ -1,0 +1,12 @@
+*.bak
+*.log
+_elephant_src
+_walker_src
+.cursor
+.claude
+.opencode
+.gemini
+.geminiignore
+.cursorignore
+.chats
+.tmp
